@@ -49,7 +49,7 @@ public class Cortador {
 
 
             if(autura){
-                if(chapa.getAltura()<= peca.getAltura()&& chapa.getLargura()<= peca.getAltura()) return  chapa;
+                if(chapa.getAltura()<= peca.getAltura() && chapa.getLargura()<= peca.getAltura()) return  chapa;
                 System.out.println("cortando pela autura da peca ");
             quantidadeVertical = (int) (chapa.getAltura() / peca.getAltura());
             quantidadeHorizontal=(int) (chapa.getLargura()/ peca.getAltura());
@@ -57,8 +57,8 @@ public class Cortador {
            System.out.println("Se cortar "+peca.getAltura()+" por "+chapa.getAltura()+" resulta em "+quantidadeHorizontal+" cortes");
             if(quantidadeVertical>quantidadeHorizontal){
                 chapaAux=new Chapa(peca.getAltura(), chapa.getLargura());
-                chapaAux.setQuantidade(quantidadeHorizontal);
-                var sobraMedida =(quantidadeVertical* peca.getAltura())-chapa.getAltura();
+                chapaAux.setQuantidade(quantidadeVertical);
+                var sobraMedida =(quantidadeVertical * peca.getAltura())-chapa.getAltura();
                 sobra=new Sobra(sobraMedida,chapa.getLargura());
                 corteRecursivo(chapaAux,peca,!autura,planoDeCorte);
 
@@ -66,7 +66,7 @@ public class Cortador {
             else{
                 chapaAux=new Chapa(peca.getAltura(), chapa.getAltura());
                 chapaAux.setQuantidade(quantidadeHorizontal);
-                var sobraMedida =(quantidadeHorizontal* peca.getLargura())-chapa.getAltura();
+                var sobraMedida =(quantidadeHorizontal* peca.getAltura())-chapa.getAltura();
                 sobra=new Sobra(sobraMedida,chapa.getAltura());
                  corteRecursivo(chapaAux,peca,!autura,planoDeCorte);
             }

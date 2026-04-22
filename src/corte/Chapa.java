@@ -45,7 +45,7 @@ public class Chapa {
 
     @Override
     public  String toString(){
-        return "altura"+altura+"  Largura "+ largura+"  quantidade "+quantidade;
+        return "altura "+altura+"  Largura "+ largura+"  quantidade "+quantidade;
     }
 
 }

@@ -6,8 +6,8 @@ public class Main {
     public static void main(String[] args) {
 
         var cortador = new Cortador();
-        cortador.montarChapaParaCorte(185,275);
-        cortador.montarPecca(91,61,0.5);
+        cortador.montarChapaParaCorte(275,185);
+        cortador.montarPecca(2.5,2.5,0.5);
 
         cortador.cortar();
 

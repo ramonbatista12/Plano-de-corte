@@ -46,7 +46,7 @@ public class PlanoDeCorte {
             var s ="-".repeat(interacao);
             System.out.print("|");
             System.out.print(s);
-            System.out.println("Corte "+interacao+" "+no.chapaResultante.getAltura()+" "+no.chapaResultante.getLargura()+" quntidade "+no.chapaResultante.getQuantidade()+" Sobra "+no.chapaResultante.getSobra());
+            System.out.println("Corte "+interacao+" Altura "+no.chapaResultante.getAltura()+" largura"+no.chapaResultante.getLargura()+" quntidade "+no.chapaResultante.getQuantidade()+" Sobra "+no.chapaResultante.getSobra());
             no=no.passoAnterior;
             if(no!=null)quantidae*=no.chapaResultante.getQuantidade();
             interacao++;
